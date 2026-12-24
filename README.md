@@ -15,7 +15,7 @@ BeookSolutions kann auf Windows und Linux verwendet werden.
 ### Windows
 
 BeookSolutions steht als Desktop-App mit Benutzeroberfläche für Windows zur Verfügung.
-Die portable Version und der Installer können [hier](https://marekvonrogall.github.io/BeookSolutions/) oder auf der [Release-Seite](https://github.com/marekvonrogall/BeookSolutions/releases) heruntergeladen werden.
+Die portable Version und der Installer können [hier](https://vrmarek.me/beook/) oder auf der [Release-Seite](https://github.com/marekvonrogall/BeookSolutions/releases) heruntergeladen werden.
 
 Vorschau der Desktop-App für Windows:
 
